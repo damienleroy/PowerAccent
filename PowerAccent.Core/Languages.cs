@@ -292,6 +292,8 @@ internal static class Languages
     {
         switch (letter)
         {
+            case LetterKey._3:
+                return new char[] { '«', '»', '₃', '³' };
             case LetterKey.A:
                 return new char[] { 'à', 'â', 'á', 'ä', 'ã', 'æ' };
             case LetterKey.C:
