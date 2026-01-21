@@ -319,6 +319,7 @@ internal static class Languages
             case LetterKey.A: return new char[] { 'á', 'æ' };
             case LetterKey.D: return new char[] { 'ð' };
             case LetterKey.E: return new char[] { 'é' };
+            case LetterKey.I: return new char[] { 'í' };
             case LetterKey.O: return new char[] { 'ó', 'ö' };
             case LetterKey.U: return new char[] { 'ú' };
             case LetterKey.Y: return new char[] { 'ý' };
