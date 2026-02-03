@@ -5,6 +5,7 @@ namespace PowerAccent.Core;
 /// </summary>
 public enum Language
 {
+    AF,
     ALL,
     BG,
     CUR,
@@ -80,6 +81,7 @@ internal static class Languages
         switch (lang)
         {
             case Language.ALL: return GetDefaultLetterKeyALL(letter); // ALL
+            case Language.AF: return GetDefaultLetterKeyAF(letter); // Afrikaans
             case Language.BG: return GetDefaultLetterKeyBG(letter); // Bulgarian
             case Language.CUR: return GetDefaultLetterKeyCUR(letter); // Currency
             case Language.CY: return GetDefaultLetterKeyCY(letter); // Welsh
@@ -192,6 +194,28 @@ internal static class Languages
         }
 
         return Array.Empty<char>();
+    }
+
+    //Afrikaans
+    private static char[] GetDefaultLetterKeyAF(LetterKey letter)
+    {
+        switch (letter)
+        {
+            case LetterKey.A:
+                return new char[] { 'á', 'à', 'ä', 'â' };
+            case LetterKey.E:
+                return new char[] { 'ê', 'ë', 'é', 'è' };
+            case LetterKey.I:
+                return new char[] { 'ï', 'î', 'í' };
+            case LetterKey.O:
+                return new char[] { 'ô', 'ö', 'ó', 'ò' };
+            case LetterKey.U:
+                return new char[] { 'û', 'ú', 'ü' };
+            case LetterKey.Y:
+                return new char[] { 'ý' };
+            default:
+                return Array.Empty<char>();
+        }
     }
 
     // Bulgarian
