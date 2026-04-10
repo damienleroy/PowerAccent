@@ -30,6 +30,7 @@ public enum Language
     SP,
     SV,
     TK,
+    UA
 }
 
 internal static class Languages
@@ -104,6 +105,7 @@ internal static class Languages
             case Language.SP: return GetDefaultLetterKeySP(letter); // Spain
             case Language.SV: return GetDefaultLetterKeySV(letter); // Swedish
             case Language.TK: return GetDefaultLetterKeyTK(letter); // Turkish
+            case Language.UA: return GetDefaultLetterKeyUA(letter); // Ukranian
         }
 
         throw new ArgumentException("The language {0} is not know in this context", lang.ToString());
@@ -774,4 +776,20 @@ internal static class Languages
         return Array.Empty<char>();
     }
 
+    private static char[] GetDefaultLetterKeyUA(LetterKey letter)
+    {
+        switch (letter)
+        {
+            case LetterKey.RightBrace:
+                return new char[] { 'ъ', 'ї' };
+            case LetterKey.S:
+                return new char[] { 'ы', 'і' };
+            case LetterKey.Quote:
+                return new char[] { 'э', 'є' };
+            case LetterKey.Tilde:
+                return new char[] { 'ё' };
+        }
+
+        return Array.Empty<char>();
+    }
 }
