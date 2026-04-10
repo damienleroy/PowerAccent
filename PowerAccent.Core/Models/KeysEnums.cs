@@ -40,6 +40,9 @@ public enum LetterKey : uint
     Y = User32.VK.VK_Y,
     Z = User32.VK.VK_Z,
     _ = User32.VK.VK_OEM_COMMA,
+    RightBrace = User32.VK.VK_OEM_6,
+    Quote = User32.VK.VK_OEM_7,
+    Tilde = User32.VK.VK_OEM_3,
 }
 
 public enum TriggerKey : uint

@@ -23,6 +23,7 @@
 		<None Remove="Resources\Flags\RS.jpg" />
 		<None Remove="Resources\Flags\SA.jpg" />
 		<None Remove="Resources\Flags\SV.jpg" />
+		<None Remove="Resources\Flags\UA.jpg" />
 		<None Remove="Resources\win11desktop.jpg" />
 		<None Remove="Resources\Flags\ALL.jpg" />
 		<None Remove="Resources\Flags\CUR.jpg" />
@@ -52,6 +53,7 @@
 		<Resource Include="Resources\Flags\RS.jpg" />
 		<Resource Include="Resources\Flags\SA.jpg" />
 		<Resource Include="Resources\Flags\SV.jpg" />
+		<Resource Include="Resources\Flags\UA.jpg" />
 		<Resource Include="Resources\win11desktop.jpg" />
 		<Resource Include="Resources\Flags\ALL.jpg" />
 		<Resource Include="Resources\Flags\CUR.jpg" />
